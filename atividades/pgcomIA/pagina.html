@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelGear | Monte seu PC Gamer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        /* Fundo escuro roxo profundo com um leve degradê */
+        background: radial-gradient(circle at top, #1e1338 0%, #0d081a 100%);
+        color: #f3e8ff;
+        line-height: 1.6;
+        min-height: 100vh;
+        }
+
+        header {
+        background: rgba(24, 15, 48, 0.85);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid #4c1d95;
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        }
+
+        .logo {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.logo span {
+  color: #c084fc; /* Lilás vibrante */
+}
+
+header p {
+  color: #d8b4fe;
+  font-size: 14px;
+}
+
+/* Conteúdo Principal */
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.intro h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.intro h1 span {
+  background: linear-gradient(90deg, #a855f7, #e879f9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.intro p {
+  color: #c4b5fd;
+  font-size: 16px;
+}
+
+        .form-card {
+  background: #170f2e;
+  border: 1px solid #3b236b;
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(216, 180, 254, 0.1);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.form-card:hover {
+  border-color: #6d28d9;
+}
+
+.section-title {
+  font-size: 19px;
+  color: #d8b4fe; /* Lilás claro */
+  margin-bottom: 22px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #3b236b;
+  letter-spacing: 0.5px;
+}
+
+/* Grelha e Campos */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+label, .group-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ede9fe;
+}
+
+.required {
+  color: #f472b6; /* Rosa-lilás para destacar o asterisco */
+}
+
+/* Inputs, Selects e Textarea */
+input, select, textarea {
+  width: 100%;
+  padding: 12px 14px;
+  background: #0f0921;
+  border: 1px solid #4c1d95;
+  border-radius: 10px;
+  color: #f5f3ff;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+        input:focus, select:focus, textarea:focus {
+            border-color: #38bdf8;
+            box-shadow: 0 0 0 2px #38bdf830;
+        }
+
+        input::placeholder, textarea::placeholder {
+            color: #718096;
+        }
+
+        select option {
+            background: #111c2e;
+        }
+
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 13px;
+            margin-top: 12px;
+        }
+
+        .option {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: normal;
+            cursor: pointer;
+            color: #cbd5e1;
+        }
+
+        .option input {
+            width: 16px;
+            height: 16px;
+            accent-color: #38bdf8;
+            cursor: pointer;
+        }
+
+        textarea {
+            min-height: 110px;
+            resize: vertical;
+        }
+
+        input[type="file"] {
+            padding: 10px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        button {
+            padding: 14px 24px;
+            border-radius: 7px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit {
+            background: #0284c7;
+            color: white;
+            border: none;
+            flex: 1;
+        }
+
+        .submit:hover {
+            background: #0369a1;
+            transform: translateY(-2px);
+        }
+
+        .reset {
+            background: transparent;
+            color: #cbd5e1;
+            border: 1px solid #475569;
+        }
+
+        .reset:hover {
+            background: #263750;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            background: #101a2c;
+            border-top: 1px solid #263750;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+
+        footer strong {
+            color: #38bdf8;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 8px;
+                text-align: center;
+            }
+
+            .intro h1 {
+                font-size: 25px;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .full {
+                grid-column: auto;
+            }
+
+            .form-card {
+                padding: 20px;
+            }
+
+            .buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">PIXEL<span>GEAR</span></div>
+        <p>Performance • Tecnologia • Qualidade</p>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h1>Monte seu <span>PC Gamer</span></h1>
+            <p>Personalize sua máquina e solicite um orçamento exclusivo.</p>
+        </section>
+
+        <form action="#" method="POST" enctype="multipart/form-data">
+
+            <!-- DADOS DO CLIENTE -->
+            <section class="form-card">
+
+                <h2 class="section-title">01. Dados do cliente</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="nome">Nome completo <span class="required">*</span></label>
+                        <input type="text" id="nome" name="nome"
+                        placeholder="Digite seu nome" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail <span class="required">*</span></label>
+                        <input type="email" id="email" name="email"
+                        placeholder="seuemail@exemplo.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="whatsapp">WhatsApp <span class="required">*</span></label>
+                        <input type="tel" id="whatsapp" name="whatsapp"
+                        placeholder="(19) 99999-9999" required>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- HARDWARE -->
+            <section class="form-card">
+
+                <h2 class="section-title">02. Preferências de hardware</h2>
+
+                <div class="form-group">
+                    <label for="gpu">Placa de vídeo desejada <span class="required">*</span></label>
+
+                    <select id="gpu" name="gpu" required>
+                        <option value="">Selecione uma GPU</option>
+                        <option value="GTX 1650">NVIDIA GTX 1650 4GB</option>
+                        <option value="RTX 3050">NVIDIA RTX 3050</option>
+                        <option value="RTX 3060">NVIDIA RTX 3060</option>
+                        <option value="RTX 4060">NVIDIA RTX 4060</option>
+                        <option value="RTX 4070">NVIDIA RTX 4070</option>
+                        <option value="AMD Radeon">AMD Radeon</option>
+                        <option value="Indiferente">Não tenho preferência</option>
+                    </select>
+                </div>
+
+                <div style="margin-top: 25px;">
+                    <p class="group-label">Objetivo principal da máquina <span class="required">*</span></p>
+
+                    <div class="options">
+
+                        <label class="option">
+                            <input type="radio" name="objetivo"
+                            value="Jogos eletrônicos" required>
+                            Jogos eletrônicos / E-sports
+                        </label>
+
+                        <label class="option">
+                            <input type="radio" name="objetivo"
+                            value="Streaming">
+                            Transmissões e criação de conteúdo
+                        </label>
+
+                        <label class="option">
+                            <input type="radio" name="objetivo"
+                            value="Edicao">
+                            Edição de vídeo e arquitetura
+                        </label>
+
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- SERVIÇOS -->
+            <section class="form-card">
+
+                <h2 class="section-title">03. Serviços adicionais</h2>
+
+                <p class="group-label">Selecione os serviços desejados:</p>
+
+                <div class="options">
+
+                    <label class="option">
+                        <input type="checkbox" name="adicionais"
+                        value="RGB">
+                        Iluminação LED RGB adicional
+                    </label>
+
+                    <label class="option">
+                        <input type="checkbox" name="adicionais"
+                        value="Configuracao">
+                        Configuração de desempenho
+                    </label>
+
+                    <label class="option">
+                        <input type="checkbox" name="adicionais"
+                        value="Garantia">
+                        Garantia estendida de 3 anos
+                    </label>
+
+                </div>
+
+            </section>
+
+            <!-- OBSERVAÇÕES -->
+            <section class="form-card">
+
+                <h2 class="section-title">04. Informações complementares</h2>
+
+                <div class="form-group">
+                    <label for="observacoes">Observações ou dúvidas</label>
+
+                    <textarea id="observacoes" name="observacoes"
+                    placeholder="Conte um pouco sobre suas preferências, jogos que pretende jogar ou dúvidas sobre a configuração..."></textarea>
+                </div>
+
+                <div class="form-group" style="margin-top: 22px;">
+                    <label for="foto">Foto do setup de referência</label>
+                    <input type="file" id="foto" name="foto"
+                    accept="image/*">
+                </div>
+
+                <div class="buttons">
+                    <button type="submit" class="submit">
+                        Solicitar orçamento
+                    </button>
+
+                    <button type="reset" class="reset">
+                        Limpar campos
+                    </button>
+                </div>
+
+            </section>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p><strong>PIXELGEAR</strong> — Tecnologia para ir além.</p>
+        <p style="margin-top: 8px;">
+            "Desempenho não é um luxo, é uma necessidade."
+        </p>
+        <p style="margin-top: 12px;">© 2026 PixelGear Team. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
+

@@ -43,24 +43,23 @@
         <section id="sobre" class="info">
             <h3>Sobre a PixelGear</h3>
             <p>
-<<<<<<< HEAD
+
                 A <strong>PixelGear eSports Store</strong> é a sua loja de confiança para equipamentos de alto desempenho.<br>
                 Fundada em 2026, nossa missão é fornecer aos gamers e profissionais de tecnologia os melhores produtos do mercado.<br>
                 Com uma equipe especializada, garantimos qualidade, suporte técnico e entrega rápida para todo o Brasil.
-=======
+
                 Somos apaixonados por performance, qualidade e experiências imersivas.
                 Nossa loja combina hardware de ponta com atendimento especializado para gamers,
                 streamers e criadores de conteúdo.
->>>>>>> 4d5f388e2bc734baf1e152f153cecb0a80b5ae65
+
             </p>
         </section>
 
         <hr>
 
-<<<<<<< HEAD
 <body> 
     <h1>Configuração de Hardeware</h1>
-
+    <form action="#" method="post">
     <hr>
     <!--Configuração de Hardware-->
     <fieldset>
@@ -72,7 +71,7 @@
         <option value="rtx_4070_ti">Edição de vídeo</option>
         <option value="rtx_4060_ti">Design gráfico</option>
         <option value="rx_7900_xtx">Trabalho remoto</option>
-    </select>
+        </select>
     </p>
 
     <p>
@@ -83,8 +82,6 @@
         <label for="media">Média</label>
         <label for="baixa">Baixa</label>                                        
         <label for="alta">Alta</label>
-
-        </strong>
     </p>
 
     <p>
@@ -100,11 +97,9 @@
         <input type="number" name="orcamento" min="1000" max="20000" step="100" required> R$3000 a R$4500
     </p>
     </fieldset>
+</form>
 </body>
 
-
-=======
->>>>>>> 4d5f388e2bc734baf1e152f153cecb0a80b5ae65
         <section id="destaques" class="product">
             <h3>Destaque da Semana</h3>
             <p>PC Beast Edition <sup>v2.0</sup> - O setup ideal para gamers, criadores e profissionais exigentes.</p>
@@ -126,10 +121,9 @@
         <hr>
 
         <section id="produtos" class="product">
-<<<<<<< HEAD
-=======
+
             <h3>Periférico em Destaque</h3>
->>>>>>> 4d5f388e2bc734baf1e152f153cecb0a80b5ae65
+
             <p>Headset Kraken Surround 7.1 - Áudio imersivo com precisão e conforto para longas jornadas.</p>
 
             <img src="https://http2.mlstatic.com/D_NQ_NP_2X_629823-MLA99849339403_112025-F.webp" alt="Headset Kraken Surround 7.1 preto" class="product-img" style="max-width: 220px;">
@@ -143,7 +137,7 @@
             </ul>
 
             <p class="price"><del>R$ 799,99</del> <strong>R$ 399,99</strong></p>
-<<<<<<< HEAD
+
 
         </section>
         <hr>
@@ -183,6 +177,83 @@
     </table>
     </center>
         <hr>
+
+       <!--Grupo 01 dados do cliente em fildset-->
+    <form action="#" method="post">
+    <fieldset>
+        <legend><strong>1. Dados do Cliente</strong></legend>
+        <p>
+            <label for ="nome">Nome completo: *</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+        </p>
+        <p>
+            <label for="email">E-mail: *</label>
+            <input type="text" id="email" name="email" placeholder="Digite seu e-mail" required>
+        </p>
+        </p>
+        <label for="whatsapp">WhatsApp: *</label>
+        <input type="text" id="whatsapp" name="whatsapp" placeholder="(19) 98151-2948" required>
+        </p>
+    </fieldset>
+<br>
+<hr>
+
+<!-- Grupo 02 Configuração do Hardware-->
+    <fieldset>
+        <legend>2. Configuração do Hardware</legend>
+        <p>
+            <label for="gpu">Escolha a placa de vídeo </label>
+            <select id ="gpu" name="gpu">
+                <option value="">-- Selecione uma GPU --</option>
+                <option value="gtx1650">NVIDIA GTX 1650 4GB</option>
+                <option value= "gtx1651">NVIDIA GTX 1651 8GB</option>
+                <option value="gtx1652">NVIDIA GTX 1652 16GB</option>
+            </select>
+        </p>
+        <p>
+        <strong>Serviços e adicionais desejados</strong>
+        <inptu type="radio" id="jogos" name="objetivo" value="jogos" checked>
+         <label></label>for="jogos">Jogos eletrônicos</label><br>
+
+        <input type="radio" id="streaming" name="objetivo"  value="streaming" ></inptu>
+        <label for="streaming">live sream / criação de conteúdo</label><br>
+
+        <input type="radio" id="trabalho" name="objetivo" value="trabalho">
+        <label for="trabalho">Trabalho / Uso geral</label> 
+   </p>
+
+   <p>
+    <strong>Serviços e adicionais desejados opcionais</strong>
+    <inptu type="checkbox" id="rgb" name="adicionais" value="RGB Extra" checked>
+    <label></label>for="rgb">Fita LED RGB adicional no gabinete </label><br>
+
+    <input type="checkbox" id="overclock" name="adicionais" value="Overclock">
+    <label for="overclock">Perfil de overclock configurado na BIOS</label><br>
+
+    <input type="checkbox" id="garantia-estendida" name=" objetivo" value="Garantia_3_anos">
+    <label for="garantia-estendida">Garantia estendida por 3 anos PixelGear</label>
+    </p>
+
+    <p>
+    <label for="observações">Observações ou dúvidas frequentes</strong></label><br>
+    <texarea>id="observações" name="observações" rows="4" cols="50" placeholder="descreva os jogos que pretendem jogar" </texarea>
+    </p>
+
+    <p>
+        <label for="foto_referencia">Anexar prints ou foto de referencia</label>
+        
+        <input type="file" id="foto_referencia" name="foto_referencia" accept="image/*">
+        </p>
+        <br>
+    </p>
+
+    <p>
+    <button type ="submit">Enviar solicitação de orçamento</button>
+    <br><button type="reset">🧹 Limpar Campos</button> 
+    </p>
+</fieldset>
+</form>
+
         <center>
 <p class="promo"><i>Preço promocional por tempo limitado!</i></p>
 <p class="signature"><i>Desempenho não é um luxo, é uma necessidade - <strong>PixelGear Team 2026</strong></i></p>
@@ -192,7 +263,7 @@
 </a>
 </body>
 </html>
-=======
+
         </section>
 
         <hr>
@@ -207,4 +278,4 @@
     </main>
 </body>
 </html>
->>>>>>> 4d5f388e2bc734baf1e152f153cecb0a80b5ae65
+
